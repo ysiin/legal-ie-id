@@ -1,10 +1,13 @@
-scikit-learn>=1.5
-sklearn-crfsuite>=0.5
-seqeval>=1.2
-pandas>=2.2
-joblib>=1.4
-streamlit>=1.40
-fastapi>=0.115
-uvicorn>=0.32
-pypdf>=5.0
-requests>=2.32
+# Versi di-pin persis sama dengan environment training —
+# model .joblib (pickle) bisa gagal dimuat bila versi sklearn/numpy berbeda.
+numpy==2.5.1
+scikit-learn==1.9.0
+sklearn-crfsuite==0.5.0
+seqeval==1.2.2
+pandas==3.0.3
+joblib==1.5.3
+streamlit==1.59.0
+fastapi==0.139.0
+uvicorn==0.50.2
+pypdf==6.14.2
+requests==2.34.2

@@ -8,8 +8,7 @@ __pycache__/
 # cara mengunduhnya). File processed kecil boleh ikut.
 data/raw/indoler.json
 
-# Model hasil training berukuran besar
-models/*.joblib
+# Model ikut di-commit (dibutuhkan deployment Streamlit Cloud, ~10 MB total)
 
 # Log
 *.log
