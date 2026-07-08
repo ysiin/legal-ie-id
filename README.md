@@ -11,10 +11,6 @@ pengadilan Indonesia secara otomatis** (nama terdakwa, hakim, nomor putusan,
 pasal yang dilanggar, tuntutan & putusan hukuman, dll.) sekaligus
 **mengklasifikasikan jenis dakwaan** (tunggal / alternatif / subsider).
 
-> **UAS Artificial Intelligence (CIK4104/4) — Universitas Cakrawala, 2026.**
-> Topik 9: *Ekstraksi Informasi Otomatis Dokumen Legal — Information
-> Extraction untuk identifikasi entitas penting secara otomatis.*
-
 ---
 
 ## 1. Masalah & Tujuan Terukur
@@ -342,6 +338,3 @@ skema (mis. field `text` tidak ada).
    Transformation-Based Learning* (skema IOB).
 6. seqeval: *A Python framework for sequence labeling evaluation*.
 
----
-
-*Dibangun untuk UAS AI 2026 — Kelompok [isi nama kelompok], Kelas AI03.*
