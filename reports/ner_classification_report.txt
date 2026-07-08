@@ -1,0 +1,26 @@
+                                   precision    recall  f1-score   support
+
+                       Jenis Amar      0.935     0.586     0.720       268
+                    Jenis Dakwaan      0.824     0.691     0.752       230
+                    Jenis Perkara      0.697     0.479     0.568       259
+           Melanggar UU (Dakwaan)      0.593     0.430     0.498       372
+Melanggar UU (Pertimbangan Hukum)      0.788     0.509     0.619       373
+          Melanggar UU (Tuntutan)      0.714     0.620     0.664       258
+               Nama Hakim Anggota      0.927     0.781     0.848       524
+                 Nama Hakim Ketua      0.885     0.802     0.841       268
+                       Nama Jaksa      0.917     0.787     0.847       267
+                    Nama Panitera      0.943     0.806     0.869       268
+                   Nama Pengacara      0.667     0.027     0.053        73
+                  Nama Pengadilan      0.973     0.944     0.958       268
+                       Nama Saksi      0.816     0.608     0.697      1037
+                    Nama Terdakwa      0.958     0.916     0.936       345
+                    Nomor Putusan      0.962     0.933     0.947       268
+                  Putusan Hukuman      0.852     0.891     0.871       303
+                 Tanggal Kejadian      0.000     0.000     0.000       488
+                  Tanggal Putusan      0.936     0.821     0.875       268
+                    Tingkat Kasus      0.977     0.969     0.973       262
+                 Tuntutan Hukuman      0.840     0.783     0.811       309
+
+                        micro avg      0.862     0.661     0.748      6708
+                        macro avg      0.810     0.669     0.717      6708
+                     weighted avg      0.791     0.661     0.714      6708

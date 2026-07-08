@@ -1,0 +1,10 @@
+scikit-learn>=1.5
+sklearn-crfsuite>=0.5
+seqeval>=1.2
+pandas>=2.2
+joblib>=1.4
+streamlit>=1.40
+fastapi>=0.115
+uvicorn>=0.32
+pypdf>=5.0
+requests>=2.32

@@ -1,0 +1,10 @@
+{
+  "model": "LinearSVC + TF-IDF(1,2) + n_pasal_dakwaan (fitur dari CRF)",
+  "test_feature_mode": "prediksi CRF (end-to-end)",
+  "train_docs": 611,
+  "test_docs": 219,
+  "svm_accuracy": 0.7443,
+  "svm_macro_f1": 0.6186,
+  "baseline_nb_accuracy": 0.6712,
+  "baseline_nb_macro_f1": 0.472
+}

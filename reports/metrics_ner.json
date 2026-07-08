@@ -1,0 +1,11 @@
+{
+  "model": "CRF (l2sgd, max_iter=60)",
+  "train_docs": 695,
+  "test_docs": 268,
+  "train_seconds": 718.1,
+  "predict_seconds": 17.3,
+  "token_accuracy": 0.9904,
+  "precision": 0.8619,
+  "recall": 0.6614,
+  "f1": 0.7485
+}

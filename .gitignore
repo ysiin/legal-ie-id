@@ -1,0 +1,16 @@
+# Lingkungan virtual & cache
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Dataset mentah berukuran besar — JANGAN di-commit (lihat README untuk
+# cara mengunduhnya). File processed kecil boleh ikut.
+data/raw/indoler.json
+
+# Model hasil training berukuran besar
+models/*.joblib
+
+# Log
+*.log
+reports_train_ner.log

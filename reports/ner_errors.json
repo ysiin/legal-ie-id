@@ -1,0 +1,182 @@
+[
+  {
+    "context": "bersalah melakukan tindak pidana “dengan sengaja menyeienggarakan kegiatan atau",
+    "token": "“dengan",
+    "gold": "B-Jenis Perkara",
+    "pred": "O"
+  },
+  {
+    "context": "membenarkan semua; 2. saksi hesti irianto p",
+    "token": "hesti",
+    "gold": "B-Nama Saksi",
+    "pred": "O"
+  },
+  {
+    "context": "5. keterangan saksi ahli masduki, se, mkes. ; -",
+    "token": "masduki,",
+    "gold": "B-Nama Saksi",
+    "pred": "O"
+  },
+  {
+    "context": "pada hari sabtu tanggal 28 april 2012 sekitar jam",
+    "token": "28",
+    "gold": "B-Tanggal Kejadian",
+    "pred": "O"
+  },
+  {
+    "context": "diiancam pidana sebagaimana dimaksud pasal 55 huruf a uu",
+    "token": "pasal",
+    "gold": "B-Melanggar UU (Dakwaan)",
+    "pred": "O"
+  },
+  {
+    "context": "dan adil ; mengingat pasal pasal 55 huruf a",
+    "token": "pasal",
+    "gold": "O",
+    "pred": "B-Melanggar UU (Pertimbangan Hukum)"
+  },
+  {
+    "context": "selaku ketua majelis hakim, irianto p. utama, sh mhum",
+    "token": "irianto",
+    "gold": "B-Nama Hakim Anggota",
+    "pred": "O"
+  },
+  {
+    "context": "bersalah melakukan tindak pidana pencurian dengan pemberatan melanggar pasal",
+    "token": "pencurian",
+    "gold": "B-Jenis Perkara",
+    "pred": "O"
+  },
+  {
+    "context": "dan diancam pidana dalam pasal 363 ayat (1) ke",
+    "token": "pasal",
+    "gold": "O",
+    "pred": "B-Melanggar UU (Tuntutan)"
+  },
+  {
+    "context": "pada hari sabtu tanggal 31 januari 2015 sekitar jam",
+    "token": "31",
+    "gold": "B-Tanggal Kejadian",
+    "pred": "O"
+  },
+  {
+    "context": "karena telah didakwa dengan dakwaan yang tunggal perbuatan terdakwa",
+    "token": "dakwaan",
+    "gold": "B-Jenis Dakwaan",
+    "pred": "O"
+  },
+  {
+    "context": "ketua, erwindu, sh dan m. fahmi hary nugroho, sh,",
+    "token": "m.",
+    "gold": "B-Nama Hakim Anggota",
+    "pred": "O"
+  },
+  {
+    "context": "sujono, bersalah melakukan tindak penipuan, sebagaimana dakwaan kesatu melanggar",
+    "token": "penipuan,",
+    "gold": "B-Jenis Perkara",
+    "pred": "O"
+  },
+  {
+    "context": "dengan denda. 3 saksi kuncoro amrih wijayanto. - bahwa",
+    "token": "kuncoro",
+    "gold": "B-Nama Saksi",
+    "pred": "O"
+  },
+  {
+    "context": "tidak tahu. 4 saksi gesang kaeka putra, ssos. -",
+    "token": "gesang",
+    "gold": "B-Nama Saksi",
+    "pred": "O"
+  },
+  {
+    "context": "diatur dan diancam dalam pasal 378 kuhp, atau kedua",
+    "token": "pasal",
+    "gold": "O",
+    "pred": "B-Melanggar UU (Dakwaan)"
+  },
+  {
+    "context": "mengingat pasal 378 kuhp, undang-undang no. 8 tahun 1981",
+    "token": "undang-undang",
+    "gold": "O",
+    "pred": "B-Melanggar UU (Pertimbangan Hukum)"
+  },
+  {
+    "context": "pada hari selasa tanggal 16 juni 2015 oleh majelis",
+    "token": "16",
+    "gold": "O",
+    "pred": "B-Tanggal Putusan"
+  },
+  {
+    "context": "melakukan tindak pidana \" penganiayaan \" sebagaimana diatur dan",
+    "token": "penganiayaan",
+    "gold": "B-Jenis Perkara",
+    "pred": "O"
+  },
+  {
+    "context": "sebagai berikut: saksi i armani: - bahwa saksi pernah",
+    "token": "armani:",
+    "gold": "B-Nama Saksi",
+    "pred": "O"
+  },
+  {
+    "context": "pada keterangannya. saksi ii ainur rasyid: - bahwa terdakwa",
+    "token": "ainur",
+    "gold": "B-Nama Saksi",
+    "pred": "O"
+  },
+  {
+    "context": "terdakwa membenarkannya. saksi iii supyan alsiyan: - bahwa awalnya",
+    "token": "supyan",
+    "gold": "B-Nama Saksi",
+    "pred": "O"
+  },
+  {
+    "context": "pada hari minggu tanggal 19 maret 2017 sekira pukul",
+    "token": "19",
+    "gold": "B-Tanggal Kejadian",
+    "pred": "O"
+  },
+  {
+    "context": "repertum no. b/06/iii/2017/, tanggal 21 maret 2017 yang di",
+    "token": "21",
+    "gold": "B-Tanggal Kejadian",
+    "pred": "O"
+  },
+  {
+    "context": "pengganti, dengan dihadiri oleh, annisa novitasari,sh., selaku jaksa penuntut",
+    "token": "annisa",
+    "gold": "B-Nama Jaksa",
+    "pred": "O"
+  },
+  {
+    "context": "bersalah melakukan tindak pidana pencurian sebagaimana dalam pasal 362",
+    "token": "pencurian",
+    "gold": "B-Jenis Perkara",
+    "pred": "O"
+  },
+  {
+    "context": "pada hari rabu, tanggal 02 mei 2012 sekitar pukul",
+    "token": "02",
+    "gold": "B-Tanggal Kejadian",
+    "pred": "O"
+  },
+  {
+    "context": "oleh jaksa penuntut umum ida nurliana, sh pada kejaksaan",
+    "token": "ida",
+    "gold": "B-Nama Jaksa",
+    "pred": "O"
+  },
+  {
+    "context": "bersalah melakukan tindak pidana perjudian diatur dan diancam pidana",
+    "token": "perjudian",
+    "gold": "B-Jenis Perkara",
+    "pred": "O"
+  },
+  {
+    "context": "oleh kami udjianti, sh mh hakim ketua",
+    "token": "mh",
+    "gold": "I-Nama Hakim Ketua",
+    "pred": "O"
+  }
+]

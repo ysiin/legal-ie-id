@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+  alternatif      0.667     0.850     0.747        80
+    subsider      0.400     0.194     0.261        31
+     tunggal      0.873     0.824     0.848       108
+
+    accuracy                          0.744       219
+   macro avg      0.646     0.623     0.619       219
+weighted avg      0.730     0.744     0.728       219
